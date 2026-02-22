@@ -1,0 +1,49 @@
+# --- Secrets / local env ---
+.env
+.env.*
+!.env.example
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- AI tooling local state ---
+.claude/
+.history/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Local logs / run artifacts ---
+*.log
+
+# --- RAG / vector store artifacts (keep your source docs) ---
+data/**/chroma/
+data/**/chroma.sqlite3
+data/**/faiss*/
+data/**/vectorstore*/
+data/**/index*/
+data/uploads/
+data/ingest_sources/
+data/**/*.sqlite3
+
+# --- Project-specific excludes ---
+data/sample_docs/investment_strategies.md
+data/sample_docs/market_trends_2024.txt
+data/sample_docs/README.md
+data/sample_docs/tech_sector_analysis.md
